@@ -32,3 +32,95 @@ The 100 Days of Code Tracker is designed to help developers stay consistent with
 git clone https://github.com/DopeGrammerZA/100DaysOfCode.git
 cd 100-days-of-code-tracker
 # Open index.html in your browser
+
+🛠️ How to Use
+Set Your Current Day: Use the + and - buttons to adjust your current day
+
+Log Your Progress: Type what you worked on in the input field and click "Add Log"
+
+Track Visually: Watch the progress bar fill as you advance through days
+
+Review History: See all your previous logs in the activity section
+
+Your progress is automatically saved in your browser's local storage, so you never lose your data!
+
+📁 Project Structure
+text
+100DaysOfCode/
+│
+├── index.html          # Main HTML structure
+├── style.css           # Styling and responsive layout
+├── script.js           # Application logic and functionality
+└── README.md           # Project documentation (this file)
+🎨 Customization
+Changing Colors & Theme
+Edit the CSS variables in style.css:
+
+css
+:root {
+    --primary-color: #your-color;
+    --secondary-color: #your-color;
+    --accent-color: #your-color;
+}
+Adding New Features
+The modular JavaScript in script.js makes it easy to add features like:
+
+Export functionality
+
+Dark/light mode toggle
+
+Auto-advancing days
+
+Achievement badges
+
+💡 Tips for Success
+Be Consistent: Code every day, even if it's just for 30 minutes
+
+Document Thoroughly: Use the logs to reflect on what you've learned
+
+Celebrate Milestones: The progress bar helps visualize your achievement
+
+Stay Accountable: Share your progress with the coding community
+
+🛠️ Technologies Used
+HTML5 - Semantic structure and accessibility
+
+CSS3 - Modern styling with Flexbox and CSS Variables
+
+JavaScript (ES6) - Client-side logic and localStorage API
+
+Local Storage - Persistent data storage
+
+🤝 Contributing
+Contributions are welcome! Feel free to:
+
+Report bugs
+
+Suggest new features
+
+Submit pull requests
+
+Improve documentation
+
+📄 License
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+👨‍💻 Author
+Kagiso Masebe
+
+GitHub: @yourusername
+
+Company: Kagimedia Technologies
+
+Website: kagimedia.com
+
+🙏 Acknowledgments
+Inspired by the #100DaysOfCode movement
+
+Built for developers by developers
+
+Special thanks to the coding community for feedback and support
+
+Happy Coding! 🚀 Remember: Consistency is key to mastering programming.
+
+"The only way to learn to code is to code. A lot." - Unknown
