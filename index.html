@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 Days of Code Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>100 Days of Code — Tracker</h1>
+        <p class="subtitle">Stay consistent and track your journey 🚀</p>
+    </header>
+
+    <main>
+        <div class="status">
+            <p>Current Day: <span id="day">1</span> / 100</p>
+            <p>Progress: <span id="percent">1%</span></p>
+        </div>
+
+        <div class="progress-bar">
+            <div id="bar"></div>
+        </div>
+
+        <div class="buttons">
+            <button id="prev">−</button>
+            <button id="next">+</button>
+            <button id="reset">Reset</button>
+        </div>
+
+        <div class="log-section">
+            <h3>Add Log</h3>
+            <input type="text" id="logInput" placeholder="What did you do today?">
+            <button id="addLog">Add</button>
+        </div>
+
+        <ul id="logList"></ul>
+    </main>
+
+    <footer>
+        <p>Progress saved automatically in your browser ✅</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
