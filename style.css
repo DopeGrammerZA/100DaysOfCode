@@ -49,6 +49,24 @@ body {
 
 }
 
+.humburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.humburger span {
+    width: 100%;
+    height: 3px;
+    background: white;
+    margin: 3px 0;
+    border-radius: 2px;
+}
+
 .h1 {
     text-align: center;
     color: var(--primary-color);
@@ -108,5 +126,21 @@ span {
         justify-content: center;
         margin: 10px 0;
     }
+
+    .humburger {
+        display: flex;
+    }
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 0;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
     
 }
