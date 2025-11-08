@@ -11,12 +11,12 @@ body {
     background-color: #f4f4f4;
     color: #333;
     box-sizing: border-box;
-    overflow: hidden
+    /* overflow: hidden */
 }
 
 .container {
     position: relative;
-    background-color: black;
+    /* background-color: black; */
     width: 100%;
     margin: auto;
     overflow: hidden;
@@ -30,6 +30,7 @@ navbar-container {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: black;
 }
 
 .navbar ul {
@@ -155,6 +156,30 @@ span {
     padding: 10px;
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
     /* Shadow to improve contrast */
+}
+
+/* About us section */
+
+.about-us{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 30px 30px;
+}
+
+.about-us img{
+    height: 400px;
+    width: 400px;
+}
+
+.about-text{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+}
+
+.about-text button{
+    
 }
 
 /* Responsive Styles */

@@ -14,3 +14,10 @@
 - Added the hero section
 - Styled the hero section to appear well on 320px screens
 - Fixed the hero content to be able to display over the overlay
+
+### Day 4 — Added about section 🚀
+- Added the about section
+- Added the about image
+- Styled the about image to appear professionally
+- Added the about text
+-Add the cta button on the about section
