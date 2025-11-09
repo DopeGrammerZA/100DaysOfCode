@@ -20,4 +20,9 @@
 - Added the about image
 - Styled the about image to appear professionally
 - Added the about text
--Add the cta button on the about section
+- Add the cta button on the about section
+
+### Day 5 — Fix the about and the hero section 🚀
+- Fixed the NavBar to have a solid bg-color
+- Customized the about us section for 320px device
+- Added the hover effect on the cta button
