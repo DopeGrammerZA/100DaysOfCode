@@ -26,3 +26,9 @@
 - Fixed the NavBar to have a solid bg-color
 - Customized the about us section for 320px device
 - Added the hover effect on the cta button
+
+### Day 6 — Made Research about DevOps vs Full Stack Development🚀
+- Learnt the difference between DevOps vs Full Stack Development
+- Learnt which One is the best option for me
+- Decided to Stick to Full Stack Development
+
