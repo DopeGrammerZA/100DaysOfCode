@@ -30,10 +30,15 @@ The 100 Days of Code Tracker is designed to help developers stay consistent with
 ### Method 2: Clone Repository
 ```bash
 git clone https://github.com/DopeGrammerZA/100DaysOfCode.git
-cd 100-days-of-code-tracker
+```
 # Open index.html in your browser
 
-🛠️ How to Use
+```bash
+cd 100-days-of-code-tracker
+```
+
+
+## 🛠️ How to Use
 Set Your Current Day: Use the + and - buttons to adjust your current day
 
 Log Your Progress: Type what you worked on in the input field and click "Add Log"
@@ -108,7 +113,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 👨‍💻 Author
 Kagiso Masebe
 
-GitHub: @yourusername
+GitHub: @DopeGrammerZA
 
 Company: Kagimedia Technologies
 
