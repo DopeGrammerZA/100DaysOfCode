@@ -301,3 +301,89 @@ span {
 
 
 }
+
+/* General Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+} */
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Gallery: Responsive grid setup */
+@media (min-width: 768px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Red & Blue styling for the grid items */
+.grid-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.red {
+  background-color: #d32f2f;
+}
+
+.blue {
+  background-color: #1976d2;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  border-radius: 10px;
+}
+
+/* Hover effects */
+.grid-item:hover img {
+  transform: scale(1.1);
+  filter: brightness(0.8);
+}
+
+/* Adding captions to the images */
+.grid-item::after {
+  content: "Click to View";
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.grid-item:hover::after {
+  opacity: 1;
+}
+
+/* Adding a responsive aspect ratio */
+.grid-item {
+  aspect-ratio: 1 / 1;
+}

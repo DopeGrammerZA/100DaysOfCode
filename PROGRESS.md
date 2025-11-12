@@ -32,3 +32,8 @@
 - Learnt which One is the best option for me
 - Decided to Stick to Full Stack Development
 
+### Day 7 — Created a responsive gallery using Grid🚀
+- Used Grid create a gallery
+- Made the grid to be responsive in all screens
+- Added stylings to look professional
+
