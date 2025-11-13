@@ -387,3 +387,13 @@ img {
 .grid-item {
   aspect-ratio: 1 / 1;
 }
+
+.js-btn{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
