@@ -37,3 +37,8 @@
 - Made the grid to be responsive in all screens
 - Added stylings to look professional
 
+### Day 8 — Created a button to practice JavaScript🚀
+- Created a styled button to practice JavaScript
+- When clicked the button changed color
+- Added an alert when the button is clicked
+
